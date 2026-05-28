@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background-color: #f8fafc;
+    }
+
+    h1 {
+        color: #1e3a8a;
+    }
+
+    form {
+        background-color: white;
+        padding: 25px;
+        width: 400px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        padding: 10px 15px;
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #1e40af;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 15px;
+        color: #f97316;
+        text-decoration: none;
+    }
+
+</style>
+
+</head>
+<body>
+
+    <h1>Add Employee</h1>
+
+    <form action="/employees/add" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+            required
+        >
+
+        <input
+            type="text"
+            name="department"
+            placeholder="Enter Department"
+            required
+        >
+
+        <input
+            type="number"
+            name="salary"
+            placeholder="Enter Salary"
+            required
+        >
+
+        <button type="submit">
+            Add Employee
+        </button>
+
+    </form>
+
+    <a href="/employees">
+        Back to Employee List
+    </a>
+
+</body>
+</html>

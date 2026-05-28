@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Employee</title>
+
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background-color: #f8fafc;
+    }
+
+    h1 {
+        color: #1e3a8a;
+    }
+
+    form {
+        background-color: white;
+        padding: 25px;
+        width: 400px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    button {
+        padding: 10px 15px;
+        background-color: #f97316;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #ea580c;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 15px;
+        color: #2563eb;
+        text-decoration: none;
+    }
+
+</style>
+
+</head>
+<body>
+
+    <h1>Edit Employee</h1>
+
+    <form
+        action="/employees/edit/<%= employee.id %>"
+        method="POST"
+    >
+
+        <input
+            type="text"
+            name="name"
+            value="<%= employee.name %>"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            value="<%= employee.email %>"
+            required
+        >
+
+        <input
+            type="text"
+            name="department"
+            value="<%= employee.department %>"
+            required
+        >
+
+        <input
+            type="number"
+            name="salary"
+            value="<%= employee.salary %>"
+            required
+        >
+
+        <button type="submit">
+            Update Employee
+        </button>
+
+    </form>
+
+    <a href="/employees">
+        Back to Employee List
+    </a>
+
+</body>
+</html>

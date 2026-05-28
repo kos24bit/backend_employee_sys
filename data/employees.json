@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Mitsos",
+    "email": "mitsos@ictt.org",
+    "department": "IT Helpdesk / Tech",
+    "salary": 50000
+  },
+  {
+    "id": 3,
+    "name": "Giannis",
+    "email": "giannis@ictt.org",
+    "department": "Artificial Intelligence",
+    "salary": 100000
+  },
+  {
+    "id": 4,
+    "name": "kosmas",
+    "email": "kosmas@ictt.org",
+    "department": "scrum dev and Scrum master techniques",
+    "salary": 60000
+  }
+]

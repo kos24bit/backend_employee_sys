@@ -1,0 +1,51 @@
+employee-management-system/
+│
+├── node_modules/
+├── public/
+│   ├── css/
+│   ├── js/
+│
+├── views/
+│   ├── partials/
+│   ├── index.ejs
+│   ├── employees.ejs
+│   ├── addEmployee.ejs
+│   ├── editEmployee.ejs
+│
+├── routes/
+│   └── employeeRoutes.js
+│
+├── data/
+│   └── employees.json
+│
+├── middleware/
+│   └── logger.js
+│
+├── tests/
+│   └── cypress/
+│
+├── app.js
+├── package.json
+└── README.md
+
+
+TASK 1 -- Setup
+=========
+mkdir employee-management-system
+cd employee-management-system
+npm init -y
+
+npm install express ejs cookie-parser
+npm install --save-dev nodemon cypress
+npm init -y
+
+//our server is running...
+http://localhost:3000
+
+
+
+TASK 2 -- File Handling using fs
+=================================
+
+
+
